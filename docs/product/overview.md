@@ -1,0 +1,34 @@
+# PetCare AI — overview
+created: 2026-12-04 17:15
+
+## Producto
+
+PetCare AI es una idea propia, todavía sin producto ni usuarios. Es una app para dueños de mascotas que reúne los datos de salud de cada animal (vacunas anuales, antiparasitarios, enfermedades existentes y otros datos que iremos descubriendo) y avisa cuando algo está por vencer.
+
+**Modo:** producto nuevo (sin producto, usuarios ni datos propios) · comercial (tiene que generar ingresos, ya sea de los dueños o de las veterinarias). No hay sponsor interno: la viabilidad se prueba con pagador, canal y unit economics. Las unit economics (costo de conseguir un usuario contra lo que paga) quedan pendientes hasta tener un precio de referencia.
+
+## Outcome
+
+Conseguir usuarios que **sigan usando** la app: personas que cargan al menos una mascota y vuelven a usarla cuando les llega un aviso. Que alguien se registre una vez no cuenta como usuario.
+
+Todavía no hay modelo de negocio definido. Cuando lo haya, este outcome se revisa.
+
+## Creencias (registro único)
+
+Cada creencia se escribe de forma que una prueba pueda refutarla. Sin anotación = no verificada.
+
+En este nivel van solo creencias sobre el usuario y el producto. Las de usabilidad y factibilidad dependen de la solución elegida: se registran como `[feature: {slug}]` cuando se exploren alternativas (ver las preguntas pendientes en el brief de la oportunidad).
+
+### Producto
+- [product] [value] Hoy los dueños no tienen un sistema que les avise: menos de la mitad recibe recordatorios de su veterinaria o usa un calendario o alarma para vacunas y antiparasitarios. Si la mayoría ya lo tiene, la app compite contra algo que funciona y no contra la nada. — Prueba: pregunta de comportamiento en la encuesta ("¿cómo te enteraste de la última vacuna?"); refuta si el 50% o más ya tiene un aviso.
+- [product] [value] La libreta sanitaria en papel les falla a los dueños: al menos 6 de cada 10 entrevistados que la usan cuentan un problema concreto con ella (la perdieron, no la tenían encima cuando la necesitaron, no entienden lo que anotó la veterinaria). — Prueba: 10 a 12 entrevistas a dueños que usan libreta; refuta si menos del 60% cuenta un problema concreto.
+- [product] [value] Los dueños quieren registrar más que vacunas y antiparasitarios: al menos el 30% de los usuarios carga en el primer mes otro dato (enfermedad, medicación, alergia, peso).
+- [product] [value] La AI es lo que hace elegir PetCare AI frente a una app de recordatorios común: al comparar las dos versiones, al menos 1 de cada 2 dueños elige la versión con AI y la razón que da es una función de AI.
+- [product] [viability] Las veterinarias son un canal para conseguir usuarios: al menos 3 de cada 10 veterinarias contactadas aceptan recomendar la app a sus clientes.
+
+### Oportunidad: olvido-de-cuidados-preventivos
+- [opportunity: olvido-de-cuidados-preventivos] [value] Al menos 1 de cada 3 dueños de perro o gato tuvo, en los últimos 12 meses, una vacuna o un antiparasitario atrasado más de un mes, o no sabe cuándo le toca el próximo.
+- [opportunity: olvido-de-cuidados-preventivos] [value] Los dueños a los que les pasa le dan importancia: lo cuentan como un problema (culpa, riesgo para el animal, un viaje o una guardería que no los aceptó) y no como un detalle sin consecuencias.
+- [opportunity: olvido-de-cuidados-preventivos] [value] Resolverlo genera uso recurrente (señal del outcome): al menos el 40% de quienes cargan una mascota sigue usando el producto a los 90 días, porque los vencimientos vuelven cada pocos meses.
+- [opportunity: olvido-de-cuidados-preventivos] [viability] Pagador dueño (B2C): al menos 1 de cada 10 dueños que usan el producto de forma recurrente paga un plan mensual equivalente a USD 2 o más (precio de referencia provisorio, se ajusta con el benchmark de precios). — Prueba: conversión a pago en una prueba de pago sin producto ("fake door") con el precio de referencia.
+- [opportunity: olvido-de-cuidados-preventivos] [viability] Pagador veterinaria (B2B): las veterinarias pierden consultas porque los clientes no vuelven a vacunar o desparasitar, y al menos 1 de cada 5 clínicas contactadas acepta pagar un abono mensual equivalente a USD 20 o más (ticket provisorio) por recuperarlas. La decisión la firma el dueño o administrador de la clínica, sin aprobación de nadie más. — Prueba: conversaciones con clínicas; refuta si menos de 1 de cada 5 acepta ese rango, o si quien decide es otra persona (una cadena, un socio, un proveedor).
