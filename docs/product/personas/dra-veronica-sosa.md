@@ -37,3 +37,9 @@
 - Principal: computadora de escritorio en la clínica (Windows) con el sistema de fichas.
 - Secundario: celular Android personal y el de la clínica con WhatsApp Business.
 - Adopta herramientas nuevas solo si otra colega se las recomienda o si un laboratorio las respalda; necesita que empiecen a funcionar sin que ella cargue datos.
+
+## Hipótesis a validar
+
+- Que Verónica decida sola la compra de software es un supuesto de esta persona, no un dato. Vale para una clínica de barrio con una sola dueña.
+- En clínicas con socios, en cadenas o cuando el software lo impone un proveedor o un laboratorio, decide otra persona (socio, administrador, gerente de cadena). Eso cambia a quién hay que convencer y cuánto tarda la venta.
+- Se contrasta en las conversaciones con clínicas: es parte de lo que refuta la creencia de viabilidad B2B ("si quien decide es otra persona").
