@@ -1,12 +1,16 @@
 # PetCare AI — árbol de producto
-generated: 2026-12-09 11:15 · rebuilt from the files, never edited by hand
+generated: 2026-12-09 11:55 · rebuilt from the files, never edited by hand
 
 **Outcome:** usuarios recurrentes: personas que cargan una mascota y vuelven cuando llega un aviso.
 
 ## Oportunidades
 
 - **Los dueños de mascotas pierden el rastro de los cuidados preventivos** · `framed` · [brief](opportunities/olvido-de-cuidados-preventivos/brief.md)
-  - Creencias: 0 confirmadas · 0 contradichas o debilitadas · 5 sin verificar
+  - Creencias: 0 confirmadas · 0 contradichas o debilitadas · 4 sin verificar
+  - Soluciones: not explored
+  - Tests: none
+- **El historial de salud de la mascota no está a mano cuando hace falta** · `framed` · [brief](opportunities/historial-no-disponible/brief.md)
+  - Creencias: 0 confirmadas · 0 contradichas o debilitadas · 3 sin verificar
   - Soluciones: not explored
   - Tests: none
 
