@@ -1,5 +1,5 @@
 # PetCare AI — árbol de producto
-generated: 2026-12-04 17:15 · rebuilt from the files, never edited by hand
+generated: 2026-12-09 11:15 · rebuilt from the files, never edited by hand
 
 **Outcome:** usuarios recurrentes: personas que cargan una mascota y vuelven cuando llega un aviso.
 

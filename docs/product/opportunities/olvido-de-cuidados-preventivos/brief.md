@@ -45,7 +45,7 @@ Usuarios recurrentes: personas que cargan una mascota y vuelven cuando llega un 
 Están registradas en `docs/product/overview.md`, que es el registro único.
 
 - [opportunity: olvido-de-cuidados-preventivos] [value] Al menos 1 de cada 3 dueños de perro o gato tuvo, en los últimos 12 meses, una vacuna o un antiparasitario atrasado más de un mes, o no sabe cuándo le toca el próximo.
-- [opportunity: olvido-de-cuidados-preventivos] [value] Los dueños a los que les pasa le dan importancia: lo cuentan como un problema (culpa, riesgo para el animal, un viaje o una guardería que no los aceptó) y no como un detalle sin consecuencias.
+- [opportunity: olvido-de-cuidados-preventivos] [value] Los dueños a los que les pasa le dan importancia: lo cuentan como un problema (culpa, riesgo para el animal, un viaje o una guardería que no los aceptó) y no como un detalle sin consecuencias. Se confirma si al menos la mitad de los entrevistados con atraso cuenta una consecuencia concreta o cambió algo después.
 - [opportunity: olvido-de-cuidados-preventivos] [value] Resolverlo genera uso recurrente (señal del outcome): al menos el 40% de quienes cargan una mascota sigue usando el producto a los 90 días.
 - [opportunity: olvido-de-cuidados-preventivos] [viability] Pagador dueño (B2C): al menos 1 de cada 10 dueños que usan el producto de forma recurrente paga un plan mensual equivalente a USD 2 o más (precio de referencia provisorio).
 - [opportunity: olvido-de-cuidados-preventivos] [viability] Pagador veterinaria (B2B): al menos 1 de cada 5 clínicas contactadas acepta pagar un abono mensual equivalente a USD 20 o más (ticket provisorio) por recuperar las consultas que pierde, y la decisión la firma el dueño o administrador de la clínica.
