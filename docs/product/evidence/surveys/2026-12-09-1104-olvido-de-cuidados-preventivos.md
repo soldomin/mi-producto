@@ -111,9 +111,10 @@ R3. Si respondiste que sí, ¿cómo te contactamos? (WhatsApp o mail) [abierta, 
 
 | Canal | A quién llega | Alcance aprox. | Link |
 |---|---|---|---|
-| Red personal (WhatsApp, Instagram, compañeros del curso) | Dueños jóvenes y muy digitales, concentrados en AMBA. Sobrerrepresenta a personas como Camila y subrepresenta al interior, a dueños mayores o menos digitales (Héctor) y a quienes no se conectan seguido. | Menos de 150 | link único con `?canal=red` |
+| Grupos de WhatsApp personales (completar nombres: familia, amigos, ex compañeros) | Familia y amigos, de varias edades. Con el pedido de reenvío ("si tenés perro o gato respondela, y si no, pasásela a alguien que tenga") llega a dueños mayores y de otras zonas. Sobrerrepresenta a quienes se llevan bien con vos, que contestan con buena voluntad. | Desconocido (los dos canales juntos, menos de 150) | `?canal=whatsapp` |
+| Historia de Instagram (cuenta personal) | Seguidores jóvenes y muy digitales, concentrados en AMBA: el perfil de Camila. Subrepresenta al interior, a dueños mayores o menos digitales (Héctor) y a quienes no entran seguido. | Desconocido | `?canal=instagram` |
 
-- **Sesgo declarado:** sale por un solo canal propio. Los resultados se leen como **direccionales** y no representan a los dueños de todo el país, aunque el screening admita todas las provincias. El corte AMBA vs. interior (D1) probablemente no tenga muestra suficiente.
+- **Sesgo declarado:** sale solo por canales propios (WhatsApp e Instagram). Los resultados se leen como **direccionales** y no representan a los dueños de todo el país, aunque el screening admita todas las provincias. El corte AMBA vs. interior (D1) probablemente no tenga muestra suficiente.
 - **n objetivo:** 30 respondentes con mascotas propias (S3) para calcular A y B. Los cortes por especie y por cantidad de mascotas son direccionales. Las personas en tránsito se reportan aparte, sin n objetivo.
 - **Alcance vs. n objetivo:** con menos de 150 personas alcanzadas y una respuesta de entre 20% y 30%, se esperan entre 30 y 45 respuestas antes del screening. Alcanza justo para las 30 con mascotas propias, sin margen. Si el 17/12 hay menos de 20, se suma un segundo canal (grupos de Facebook de mascotas del interior) con su propio link.
 - **Piloto:** 3 a 5 personas antes de publicar.
