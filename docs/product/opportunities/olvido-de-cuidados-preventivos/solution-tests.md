@@ -1,0 +1,59 @@
+---
+created: 2026-12-10 12:30
+opportunity: olvido-de-cuidados-preventivos
+solutions: docs/product/opportunities/olvido-de-cuidados-preventivos/solutions.md
+status: designed
+---
+
+# Pruebas de solución para: los dueños de mascotas pierden el rastro de los cuidados preventivos
+
+## Por qué probar
+
+Hay una sola alternativa en prueba: `recordatorios-whatsapp`. Lo que se sabe del problema es `secondary` y `synthetic`, y nadie reaccionó todavía a un recordatorio como este. Su creencia de valor sigue abierta: no se sabe si un aviso a tiempo hace que el dueño actúe o si el atraso viene de otra cosa (plata, no verle la necesidad) que ningún aviso resuelve. Esta prueba ataca esa creencia antes de construir cualquier cosa.
+
+## T1. recordatorios-whatsapp: recordatorios a mano por WhatsApp
+
+- **Estado de la prueba:** designed
+- **Diseñada:** 2026-12-10
+- **Creencia a prueba:** "[feature: recordatorios-whatsapp] [value] Al menos el 50% de los recordatorios de vencimiento enviados por WhatsApp termina en una acción declarada (aplicó, sacó turno, compró o pospuso con fecha) dentro de los 7 días." (`overview.md`)
+- **Riesgo:** [value]
+- **Tipo de prueba:** concierge
+- **Qué hacemos:**
+  1. **Alta.** Desde un número de WhatsApp dedicado a la prueba (no el personal), una persona del equipo escribe al participante, le explica la prueba, pide el consentimiento y le hace las preguntas de carga: especie, edad, fecha (o mes) de la última vacuna, y fecha y producto del último antiparasitario. Si no sabe una fecha, se registra "no sabe" y no se inventa.
+  2. **Calendario.** Con una tabla de frecuencias validada por un veterinario real (ver Material), se calcula la próxima vacuna y el próximo antiparasitario de cada mascota. Solo entran en la prueba los vencimientos que caen dentro de la ventana.
+  3. **Recordatorio.** 3 días antes de cada vencimiento se manda un único mensaje con la plantilla fija: qué toca, para qué sirve (una línea) y las opciones de respuesta "Ya lo hice", "Saqué turno o lo compré", "Lo paso para el…" y "Otra cosa". El texto es el mismo para todos, y no se agrega nada a mano.
+  4. **Sin insistir.** En los 7 días siguientes no se manda un segundo aviso. Si el participante escribe, se responde, pero no se le empuja a actuar.
+  5. **Cierre del recordatorio, día 8.** Solo a quienes no respondieron se les manda una sola pregunta: "¿Pudiste darle [X]? Si no, ¿qué pasó?". La respuesta se anota aparte: **no cuenta para la señal**, que es la acción declarada dentro de los 7 días. Sirve para separar "lo hizo y no avisó" de "no lo hizo", y para saber por qué no lo hizo (olvido igual, plata, no le ve la necesidad, ya le avisó la veterinaria).
+  6. **Baja.** Al terminar la ventana se avisa que la prueba terminó, se borran los datos de contacto en los 30 días siguientes y se ofrece una charla de 15 minutos (opcional) sobre la experiencia.
+- **Con quién:**
+  - **Perfil:** dueños de perros o gatos propios en Argentina que se ocupan de las vacunas y los antiparasitarios y que tienen al menos un vencimiento dentro de la ventana.
+  - **Cantidad:** de 12 a 15 dueños, para llegar a 20 recordatorios o más.
+  - **Reclutamiento:** del pool de opt-in de la encuesta (R3 = sí con consentimiento, R1 = no, R2 = no), y entre quienes se entrevisten, al final de la entrevista.
+  - **Mezcla buscada:** al menos 4 que hoy no reciben aviso de nadie y al menos 3 a quienes ya les avisa la veterinaria. Ese segundo grupo muestra si el aviso suma algo donde ya existe uno.
+  - **Excluidos:** compañeros del curso, personas que trabajan en el rubro o en producto o UX, las respuestas del piloto de la encuesta y animales en tránsito o de refugio, que se analizan aparte y no entran en esta prueba.
+- **Material necesario:** guion de alta con consentimiento (Ley 25.326: para qué se usan los datos, quién los ve, cuándo se borran y cómo pedir la baja); tabla de frecuencias de vacunas y antiparasitarios por especie y edad, revisada por un veterinario real antes de empezar; plantilla única del recordatorio; mensaje del día 8; y planilla de registro (ver Señal). **Queda afuera a propósito:** app, automatización, historial, links a productos o pet shops, turnos, promociones y cualquier contenido extra. Todo eso es algo que la prueba no observaría.
+- **Material:** pendiente. Lo arma `/build-solution-test` en `materials/recordatorios-whatsapp-concierge/`.
+- **Duración:** 1 semana de reclutamiento y alta, más **6 semanas** de ventana de vencimientos. El antiparasitario mensual o trimestral asegura que caigan vencimientos dentro de la ventana. Arranca después de las entrevistas (meta de la agenda: 2026-12-23) y no antes del 2027-01-04, para no medir durante las fiestas.
+- **Señal y umbral:**
+  - **Unidad:** el recordatorio enviado, no la persona.
+  - **Señal:** proporción de recordatorios que terminan en una acción declarada (cualquiera de las tres primeras respuestas, o un mensaje equivalente escrito por el participante) dentro de los 7 días, sin un segundo aviso. "Lo paso para el…" cuenta solo si trae una fecha.
+  - **Umbral:** **50% o más pasa**.
+  - **Mínimo para leer:** 20 recordatorios de al menos 10 dueños distintos, con un máximo de 3 recordatorios por dueño en el cálculo. Por debajo de eso, el resultado es `inconclusive`.
+  - **Se registra por recordatorio:** ID del participante, especie, tipo (vacuna o antiparasitario), fecha de envío, respuesta y fecha de respuesta, si contó como acción (sí o no), la respuesta del día 8 y la causa de no actuar (olvido / plata / no ve la necesidad / ya le avisó la veterinaria / otra).
+  - **Se registra por participante:** si hoy recibe aviso de alguien (sí o no) y los minutos que llevó el alta. El tiempo del alta es una observación para la creencia de usabilidad, no la prueba de esa creencia.
+- **Regla de decisión:**
+  - **continue** si el 50% o más de los recordatorios termina en una acción declarada.
+  - **change** si queda entre el 30% y el 49%. En ese caso se mira la causa de no actuar en el día 8. Si domina "plata", se reformula en combinación con `envio-antiparasitario` o con información de costo. Si domina "no ve la necesidad", se le suma el contenido de `plan-al-calendario`. Si domina "ya le avisó la veterinaria", se reorienta hacia quienes no tienen aviso. La versión cambiada lleva su propia prueba.
+  - **discard** si queda por debajo del 30%: el atraso no viene del olvido y un aviso no lo resuelve. Se vuelve a `solutions.md` para revisar `recordatorios-veterinaria`, `plan-al-calendario` y `envio-antiparasitario`.
+- **Procedencia esperada:** `real`, siempre que los participantes sean dueños del segmento reclutados como dice arriba.
+  - **Ensayo opcional:** antes de la prueba se puede hacer un ensayo de la mecánica con 2 o 3 compañeros (alta, plantilla, planilla). Ese ensayo es `synthetic`, sirve solo para ajustar el material y no se suma a la prueba ni anota ninguna creencia.
+- **Sesgo conocido:** saber que participan de una prueba puede hacer que respondan más que con un servicio real. Por eso no se insiste ni se agradece la acción mientras dura la ventana, y el paso siguiente lo corrige con más gente y más tiempo.
+- **Paso siguiente si pasa:** wizard-of-oz con envío semiautomático y un alta que el dueño completa solo por chat, con 30 dueños o más durante 3 meses. Mide si la acción se sostiene en el segundo y el tercer recordatorio, que es el indicador temprano del outcome (90 días). Ese paso incluye la prueba de usabilidad del alta (`[usability]`) y antes de empezar requiere la consulta con tecnología sobre el costo de la API de WhatsApp Business (`[feasibility]`).
+
+## Resultados
+
+*(Se completa con `/analyze-solution-tests`.)*
+
+## Decisión
+
+*(Se completa con `/analyze-solution-tests`.)*
