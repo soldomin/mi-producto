@@ -51,16 +51,16 @@ Si la creencia se midiera solo con la vacuna, quedaría cerca del umbral. Este r
 | Corte | Con atraso o sin saber | Lectura |
 |---|---|---|
 | 1 mascota | 6 / 20 (30%) | Por debajo del umbral |
-| 2 o más mascotas | **12 / 12 (100%)** | Todos. Es la diferencia más grande de la encuesta |
+| 2 o más mascotas | **12 / 12 (100%)** | Direccional (n = 12). Es la diferencia más grande de la encuesta, pero con una base estrecha |
 | AMBA | 12 / 22 (55%) | |
 | Interior | 6 / 10 (60%) | Sin diferencia con AMBA (n justo) |
 | Menos de 35 | 9 / 15 (60%) | |
 | 35 a 54 | 4 / 8 | Sin muestra |
 | 55 o más | 5 / 9 | Sin muestra |
 
-**Cómo leer el corte por cantidad de mascotas:** con una sola mascota, el problema casi no llega al umbral. Con dos o más, aparece en todos. Esto apunta a un sub-segmento ("varios calendarios que se cruzan", el perfil de Héctor) donde la oportunidad es mucho más intensa. Como son 12 casos de canales propios, no alcanza para afirmarlo: hay que verificarlo en entrevistas.
+**Cómo leer el corte por cantidad de mascotas:** con una sola mascota, el problema casi no llega al umbral. Con dos o más, aparece en todos (12 de 12, **direccional**: un 100% sobre 12 casos puede bajar mucho con pocas respuestas más). Esto apunta a un sub-segmento ("varios calendarios que se cruzan", el perfil de Héctor) donde la oportunidad es mucho más intensa. Como son 12 casos de canales propios, no alcanza para afirmarlo: hay que verificarlo en entrevistas.
 
-**Decisión (si fuera real):** la oportunidad sigue. Habría que considerar acotar el segmento a dueños de dos o más mascotas y nombrar el problema como "antiparasitario" más que como "vacunas".
+**Decisión (si fuera real):** la oportunidad sigue. Habría que considerar acotar el segmento a dueños de dos o más mascotas (corte direccional, n = 12: solo si las entrevistas lo sostienen) y nombrar el problema como "antiparasitario" más que como "vacunas".
 
 ### B. Aviso que ya tienen: **refuta** (para la vacuna)
 
@@ -113,7 +113,7 @@ Respondieron 23 de 35 completas (12 en blanco, 34%). Uso las 35 completas, con t
 
 1. **El problema es el antiparasitario, no la vacuna.** Atraso del 41% contra 19%, y "no sé cuándo toca" del 41% contra 13%. *Acción:* replantear el foco del valor ("lo que vence cada mes o cada tres meses") y priorizar en las entrevistas episodios de antiparasitario.
 2. **La veterinaria ya resuelve la vacuna y deja afuera el antiparasitario.** El 64% tiene aviso para la vacuna y el 27% para el antiparasitario. *Acción:* para `/explore-solutions`, el competidor a superar es el WhatsApp de la veterinaria. Una alternativa que complemente ese aviso (por ejemplo, para la veterinaria) es más plausible que una que lo reemplace.
-3. **Con dos o más mascotas, todos tienen atraso** (12 de 12, contra 6 de 20 con una sola). *Acción:* candidato a sub-segmento. Verificarlo en entrevistas antes de reescribir el brief.
+3. **Con dos o más mascotas, todos tienen atraso** (12 de 12, contra 6 de 20 con una sola; **direccional**, n = 12 y canales propios). *Acción:* candidato a sub-segmento. Verificarlo en entrevistas antes de reescribir el brief.
 4. **Una parte del atraso no se explica por olvido** (costo, calendario desconocido, coordinación). *Acción:* la meta 3 de la guía de entrevistas (causa del atraso) pasa a ser la más importante.
 
 ## 5. Preguntas "por qué" para entrevistas

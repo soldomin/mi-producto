@@ -59,6 +59,14 @@ La idea original de PetCare AI: una app con la ficha de cada mascota. La IA lee 
 El pet shop o el laboratorio manda la pipeta o la pastilla cuando toca, con un débito automático. El mecanismo es cambiar la regla: no hace falta acordarse porque la dosis llega sola. Ataca solo el antiparasitario, que es la parte del problema con más evidencia `secondary`.
 - **Para quién:** Martín y Héctor ya compran de forma recurrente.
 
+### A6. Tarjeta con la próxima fecha, sin software (`tarjeta-proxima-dosis`)
+
+Agregada el 2026-12-10 por la devolución docente, para tener en el set una alternativa sin software. En la consulta, o al comprar el antiparasitario, el dueño recibe una tarjeta o un imán con la próxima fecha de cada cuidado escrita a mano, para pegar en la heladera o en la libreta. El mecanismo es un recordatorio físico que está a la vista en la casa todos los días, sin registro, sin servicio y sin teléfono.
+- **Para quién:** Héctor (alfabetización digital baja), y en general quien no quiere sumar nada al teléfono.
+- **Reemplaza:** la memoria y la fecha anotada dentro de la libreta, que nadie ve hasta que la abre.
+- **Para qué sirve en la comparación:** es el piso de esfuerzo contra el workaround. Si A1 no rinde claramente más que una tarjeta en la heladera, el WhatsApp suma poco.
+- **Límite:** depende de que alguien escriba la fecha (la clínica o el pet shop) y de que el dueño la mire. No se sabe cuántas veterinarias ya entregan algo así: se puede preguntar en las conversaciones con clínicas (M3, "qué hacen hoy").
+
 **Variación descartada como alternativa:** el calendario compartido entre los miembros de la familia usa el mismo mecanismo que A1 o A4, con más funciones encima. La coordinación entre personas queda como dato para el diseño, no como alternativa.
 
 ## Comparación
@@ -70,6 +78,7 @@ El pet shop o el laboratorio manda la pipeta o la pastilla cuando toca, con un d
 | A3 `plan-al-calendario` | mixed (`secondary`: el 49% no sabe para qué sirven las vacunas y el 75% pide información; `synthetic`: pretest). Pain evidenced, relief not tested | to check with tech (el contenido necesita validación veterinaria) | weak (`assumption`). Se usa una vez y no hay uso recurrente ni pagador. Solo sirve como puerta de entrada | Quien recibe el plan lo agrega a su calendario y aplica la próxima dosis en fecha sin otro aviso |
 | A4 `app-ficha-ia` | weak (`secondary`). Hay muchas apps con lectura de libretas por IA sin tracción, y la creencia de producto "la AI hace elegir PetCare AI" quedó contradicha de forma indirecta | to check with tech (el benchmark de 30 libretas reales con 90% de acierto ya está planteado en el brief) | weak (`secondary`). Freemium convierte 2–4%, el mejor benchmark de retención en salud es 36% a 90 días y el dueño no paga recordatorios | Al menos el 30% de quienes cargan una mascota sigue usando la app a 90 días y la IA es la razón por la que la eligen |
 | A5 `envio-antiparasitario` | unknown (no hay evidencia sobre compras programadas; el costo como causa del atraso, 51% `secondary`, juega en contra) | to check with tech, y depende de un socio (pet shop o laboratorio) | mixed (`assumption`: comisión por venta; los laboratorios ya financian recordatorios, `secondary`) | Al menos 1 de cada 5 dueños que compra antiparasitario acepta un débito automático por la dosis |
+| A6 `tarjeta-proxima-dosis` | unknown (`assumption`). Es pasiva: avisa solo si el dueño la mira, y no ataca ni la plata ni el "no le veo la necesidad" | alta, sin tecnología (`assumption`). Depende de que la clínica o el pet shop la complete en cada visita o compra | weak (`assumption`). No genera uso recurrente medible ni tiene pagador propio; a lo sumo, material promocional de un laboratorio | Quien tiene la tarjeta a la vista aplica la próxima dosis en fecha sin ningún otro aviso |
 
 ## Decisión
 
@@ -77,14 +86,15 @@ El pet shop o el laboratorio manda la pipeta o la pastilla cuando toca, con un d
 
 **Por qué esta:**
 - Es la única que prueba lo central de la oportunidad (si un aviso a tiempo cambia lo que hace el dueño) por el canal que el segmento ya usa, y se puede probar a mano, sin construir nada.
-- A4, la idea original, tiene la evidencia `secondary` más en contra de las cinco (mucha oferta sin tracción, retención y pago por debajo de las creencias).
+- A4, la idea original, tiene la evidencia `secondary` más en contra de las seis (mucha oferta sin tracción, retención y pago por debajo de las creencias).
 - A2 tiene el mejor indicio de pagador, pero depende de las conversaciones con clínicas, que ya están en la agenda (2026-12-23). Si ahí aparece un pagador, A1 y A2 se pueden combinar: la clínica paga y el aviso llega por WhatsApp.
 
-**Qué queda abierto:** que A1 resulte viable. Si el dueño no paga y ninguna clínica quiere pagar, A1 puede funcionar para el usuario y no sostener el negocio.
+**Qué queda abierto:** que A1 resulte viable. Si el dueño no paga y ninguna clínica quiere pagar, A1 puede funcionar para el usuario y no sostener el negocio. Por eso el pagador se prueba en paralelo a T1, en T2 ([solution-tests.md](solution-tests.md)): una oferta de pago real al cierre del concierge (dueño) y una conversación de compra con las clínicas (A1 + A2). El wizard-of-oz no arranca sin ese resultado.
 
 ## A probar
 
 - **A1:** "Al menos el 50% de los recordatorios de vencimiento enviados por WhatsApp termina en una acción declarada (aplicó, sacó turno, compró o pospuso con fecha) dentro de los 7 días." Es la creencia que la mata: si el dueño recibe el aviso y no actúa, el atraso no venía del olvido y ningún canal de aviso lo resuelve. Diseñada en [solution-tests.md](solution-tests.md), T1 (concierge, 2026-12-10).
+- **A1, pagador (en paralelo):** las dos creencias `[viability]` de la oportunidad (dueño a USD 2 por mes, clínica a USD 20 por mes). Diseñada en [solution-tests.md](solution-tests.md), T2 (2026-12-10).
 
 ## Propuesta de valor: `recordatorios-whatsapp`
 
@@ -110,6 +120,7 @@ Las creencias `[feature]` se registraron en `overview.md` el 2026-12-10.
 - **A3 `plan-al-calendario` — parked.** Vuelve si en las entrevistas "no conocía el calendario" resulta la causa principal del atraso. Su contenido ("para qué sirve") ya entra en los mensajes de A1.
 - **A4 `app-ficha-ia` — discarded,** al menos como producto principal: es la alternativa con más evidencia `secondary` en contra. La lectura de la libreta con IA puede volver como forma de carga dentro de A1 si la carga por chat falla, o dentro de `historial-no-disponible`.
 - **A5 `envio-antiparasitario` — parked.** Vuelve si en las entrevistas aparece que el dueño compra el antiparasitario siempre en el mismo lugar y el costo no es la causa del atraso. Requiere un socio comercial.
+- **A6 `tarjeta-proxima-dosis` — parked.** Queda como piso de comparación: en T1 se registra quién ya tiene la próxima fecha a la vista, para ver si el WhatsApp rinde más que eso. Vuelve como alternativa si en T1 los que tienen la fecha a la vista actúan tanto como los que reciben el mensaje, o si las clínicas muestran que ya la entregan y funciona.
 
 ## Resultado
 

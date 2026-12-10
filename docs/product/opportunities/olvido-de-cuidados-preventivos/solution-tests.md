@@ -40,7 +40,7 @@ Hay una sola alternativa en prueba: `recordatorios-whatsapp`. Lo que se sabe del
   - **Umbral:** **50% o más pasa**.
   - **Mínimo para leer:** 20 recordatorios de al menos 10 dueños distintos, con un máximo de 3 recordatorios por dueño en el cálculo. Por debajo de eso, el resultado es `inconclusive`.
   - **Se registra por recordatorio:** ID del participante, especie, tipo (vacuna o antiparasitario), fecha de envío, respuesta y fecha de respuesta, si contó como acción (sí o no), la respuesta del día 8 y la causa de no actuar (olvido / plata / no ve la necesidad / ya le avisó la veterinaria / otra).
-  - **Se registra por participante:** si hoy recibe aviso de alguien (sí o no) y los minutos que llevó el alta. El tiempo del alta es una observación para la creencia de usabilidad, no la prueba de esa creencia.
+  - **Se registra por participante:** si hoy recibe aviso de alguien (sí o no), si tiene la próxima fecha anotada a la vista en la casa (tarjeta, imán o papel en la heladera; es el piso de `tarjeta-proxima-dosis`) y los minutos que llevó el alta. El tiempo del alta es una observación para la creencia de usabilidad, no la prueba de esa creencia.
 - **Regla de decisión:**
   - **continue** si el 50% o más de los recordatorios termina en una acción declarada.
   - **change** si queda entre el 30% y el 49%. En ese caso se mira la causa de no actuar en el día 8. Si domina "plata", se reformula en combinación con `envio-antiparasitario` o con información de costo. Si domina "no ve la necesidad", se le suma el contenido de `plan-al-calendario`. Si domina "ya le avisó la veterinaria", se reorienta hacia quienes no tienen aviso. La versión cambiada lleva su propia prueba.
@@ -48,7 +48,33 @@ Hay una sola alternativa en prueba: `recordatorios-whatsapp`. Lo que se sabe del
 - **Procedencia esperada:** `real`, siempre que los participantes sean dueños del segmento reclutados como dice arriba.
   - **Ensayo opcional:** antes de la prueba se puede hacer un ensayo de la mecánica con 2 o 3 compañeros (alta, plantilla, planilla). Ese ensayo es `synthetic`, sirve solo para ajustar el material y no se suma a la prueba ni anota ninguna creencia.
 - **Sesgo conocido:** saber que participan de una prueba puede hacer que respondan más que con un servicio real. Por eso no se insiste ni se agradece la acción mientras dura la ventana, y el paso siguiente lo corrige con más gente y más tiempo.
-- **Paso siguiente si pasa:** wizard-of-oz con envío semiautomático y un alta que el dueño completa solo por chat, con 30 dueños o más durante 3 meses. Mide si la acción se sostiene en el segundo y el tercer recordatorio, que es el indicador temprano del outcome (90 días). Ese paso incluye la prueba de usabilidad del alta (`[usability]`) y antes de empezar requiere la consulta con tecnología sobre el costo de la API de WhatsApp Business (`[feasibility]`).
+- **Paso siguiente si pasa:** wizard-of-oz con envío semiautomático y un alta que el dueño completa solo por chat, con 30 dueños o más durante 3 meses. Mide si la acción se sostiene en el segundo y el tercer recordatorio, que es el indicador temprano del outcome (90 días). Ese paso incluye la prueba de usabilidad del alta (`[usability]`) y antes de empezar requiere la consulta con tecnología sobre el costo de la API de WhatsApp Business (`[feasibility]`). **Tampoco arranca sin un resultado de T2:** si T1 pasa y ningún pagador aparece, se valida el uso pero no el modelo.
+
+## T2. recordatorios-whatsapp: quién paga (en paralelo a T1)
+
+Agregada el 2026-12-10 por la devolución docente: la viabilidad de A1 depende del pagador, y conviene seguirla a la par de la prueba de comportamiento para no terminar con uso validado y sin modelo.
+
+- **Estado de la prueba:** designed
+- **Diseñada:** 2026-12-10
+- **Creencias a prueba** (`overview.md`):
+  - **T2a, dueño:** "[opportunity: olvido-de-cuidados-preventivos] [viability] Pagador dueño (B2C): al menos 1 de cada 10 dueños que usan el producto de forma recurrente paga un plan mensual equivalente a USD 2 o más."
+  - **T2b, clínica:** "[opportunity: olvido-de-cuidados-preventivos] [viability] Pagador veterinaria (B2B): … al menos 1 de cada 5 clínicas contactadas acepta pagar un abono mensual equivalente a USD 20 o más …"
+- **Riesgo:** [viability]
+- **Tipo de prueba:** T2a, oferta de pago real al cierre del concierge. T2b, conversación de compra con una propuesta concreta.
+- **Qué hacemos:**
+  - **T2a, al cierre de T1.** En el mensaje de baja (paso 6 de T1), y no antes, para no contaminar la señal de T1: "Si querés seguir recibiendo los avisos, cuesta [ARS equivalente a USD 2] por mes. Te mandamos el link de pago del primer mes." Quien paga recibe el servicio a mano un mes más. Si el equipo decide no seguir, se le devuelve el pago y se le avisa.
+  - **T2b, después de las conversaciones con clínicas (2026-12-23).** A las clínicas que mostraron pérdida de consultas y un decisor propio (metas 1 y 3 de la guía de clínicas), se les vuelve a escribir con una propuesta concreta: "Tus clientes reciben el aviso de vacuna y antiparasitario por WhatsApp, con el nombre de la clínica, por USD 20 por mes. Piloto pago de 1 mes." Es la combinación A1 + A2: la clínica paga y el aviso le llega al dueño por WhatsApp.
+- **Con quién:** T2a, los mismos 12 a 15 participantes de T1. T2b, al menos 5 clínicas que hayan pasado por la conversación inicial.
+- **Señal y umbral:**
+  - **T2a:** dueños que pagan el primer mes, sobre los que terminaron T1. **Pasa con 2 o más** (el equivalente a 1 de cada 10 con este n). Con 12 a 15 personas, el resultado es **direccional**: 0 pagos es una señal en contra, no una refutación.
+  - **T2b:** clínicas que aceptan el piloto pago (pagan o firman el compromiso con fecha de inicio), sobre las contactadas. **Pasa con 1 de cada 5 o más.** "Me interesa, avisame" no cuenta.
+- **Regla de decisión:**
+  - **T1 pasa y T2b pasa:** continue con A1 + A2 combinadas (la clínica paga).
+  - **T1 pasa, T2a pasa y T2b no:** continue B2C, con el precio como creencia a reforzar en el wizard-of-oz.
+  - **T1 pasa y ningún pagador aparece:** change. No se avanza al wizard-of-oz. Se vuelve a `solutions.md` a revisar otro pagador (el laboratorio, que ya financia recordatorios según el research, o `envio-antiparasitario`).
+  - **T1 no pasa:** T2 se informa igual, pero no rescata la alternativa.
+- **Procedencia esperada:** `real`.
+- **Sesgo conocido:** en T2a, los participantes conocen al equipo y pueden pagar por cortesía. Por eso cuenta solo el pago, no la intención, y se registra si el participante viene de la red personal.
 
 ## Resultados
 
