@@ -62,7 +62,7 @@ Si la creencia se midiera solo con la vacuna, quedaría cerca del umbral. Este r
 
 **Decisión (si fuera real):** la oportunidad sigue. Habría que considerar acotar el segmento a dueños de dos o más mascotas (corte direccional, n = 12: solo si las entrevistas lo sostienen) y nombrar el problema como "antiparasitario" más que como "vacunas".
 
-### B. Aviso que ya tienen: **refuta** (para la vacuna)
+### B. Aviso que ya tienen: **refuta según el umbral** (para la vacuna); se anotaría como **debilitada**
 
 **Creencia:** menos de la mitad ya tiene un sistema que le avisa. Se refuta con 50% o más.
 
@@ -74,9 +74,23 @@ Si la creencia se midiera solo con la vacuna, quedaría cerca del umbral. Este r
 > "la vete me manda whatsapp para la vacuna pero para la pastilla de las pulgas no" (R008)
 > "la vacuna si me avisan pero el antipulgas lo doy cuando veo que se rasca" (R022)
 
+**Cruce: aviso de la veterinaria × atraso del antiparasitario** (agregado por la devolución docente del 2026-12-10). ¿La disciplina de la vacuna "se derrama" hacia el antiparasitario? Base: mascotas propias, sin "no aplica" en el antiparasitario (n = 29). Atraso = Q2 antiparasitario "Sí" o Q3 antiparasitario "No sé cuándo le toca".
+
+| Grupo (Q4 y Q5) | Atraso o sin saber, antiparasitario |
+|---|---|
+| La veterinaria no le avisó la vacuna | 9 / 12 (75%) |
+| La veterinaria le avisó la vacuna, pero no el antiparasitario | 8 / 11 (73%) |
+| La veterinaria le avisó la vacuna **y** el antiparasitario | **0 / 6** |
+
+**Lectura (direccional: grupos de 6 a 12 casos, canales propios):** no se ve derrame. Que la veterinaria avise la vacuna no cambia el atraso del antiparasitario (73% contra 75%). Lo que va junto con no atrasarse es que avise **el antiparasitario mismo**. Eso apoya el mecanismo de un aviso específico por cuidado (A1, o A2 si la clínica avisa los dos). Una explicación alternativa queda abierta: las veterinarias que avisan el antiparasitario pueden ser las que lo venden, y sus clientes, los más ordenados. Llevarlo a la guía de clínicas ("¿quién vende el antiparasitario?").
+
 **Por canal:** en WhatsApp, 15 de 21 tienen aviso para la vacuna; en Instagram, 6 de 12. El público más joven y de AMBA (Instagram) depende menos de la veterinaria. Es una diferencia de muestra antes que de segmento, y el n de Instagram es chico.
 
 **Decisión (si fuera real):** para la vacuna, la app compite contra un aviso que ya funciona (la veterinaria por WhatsApp). Para el antiparasitario, compite casi contra la nada. Esto refuerza lo que mostró la meta A.
+
+**Cómo se anotaría (si fuera real).** El 64% supera el umbral, pero sale de una muestra autoseleccionada por canales propios y con n justo (33). La anotación prudente no es "refutada" sino **debilitada**, y separando la creencia en dos:
+- **Vacuna, debilitada:** "— Debilitada (encuesta, canales propios, n = 33, direccional): 21/33 (64%) tuvo aviso para la última vacuna. Pasa a refutada si se repite con n ≥ 30 por segmento o con una fuente menos sesgada (por ejemplo, los totales anónimos de una clínica)."
+- **Antiparasitario, se sostiene:** "— Sin refutar (misma encuesta): 9/33 (27%) tuvo aviso para el último antiparasitario."
 
 ### C. Historial no disponible: **inconcluso**
 
