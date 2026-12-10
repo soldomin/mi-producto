@@ -33,6 +33,7 @@ W1. Contame de la clínica: hace cuánto está, quiénes trabajan, qué atienden
 M1. Pensá en los cachorros o gatitos que vacunaste por primera vez este año. ¿Qué pasó con ellos después?
    - Probes: ¿Cuántos volvieron para completar el plan? ¿Cómo lo sabés (ficha, sistema, impresión)? ¿Qué pasa con los que no vuelven: van a otra veterinaria, dejan de vacunar, no sabés?
    - Si da un número: ¿De dónde sale? (anotar si es un registro o una estimación)
+   - Si tiene un registro (sistema, planilla, chats de recordatorios): ¿Podrías compartirme solo los totales, sin datos de clientes, de cuántos avisos mandaron en los últimos meses y cuántos volvieron? (feedback docente, 2026-12-09: un dato propio de una clínica sirve como primera línea de base para la frecuencia del atraso, antes y al lado de la encuesta. Pedirlo sin insistir y nunca con datos personales.)
 
 M2. Contame del último paciente que volvió mucho más tarde de lo que le tocaba. ¿Qué pasó?
    - Probes: ¿Cómo llegó (por otra cosa, enfermo, por un aviso)? ¿Qué te dijo el dueño? ¿Qué le costó al animal o a la clínica?
@@ -84,7 +85,7 @@ C3. Agradecer.
 
 ## Plan de reclutamiento
 
-- **Fuente 1, la encuesta a dueños:** quienes respondieron "Sí" en R1 ("¿Trabajás en una veterinaria, un pet shop o una empresa de productos para mascotas?") y aceptaron la charla (R2) quedan descalificados para las entrevistas a dueños, pero son candidatos acá. Llegan por los canales de la sección **Distribución** de `evidence/surveys/2026-12-09-1104-olvido-de-cuidados-preventivos.md`. Disponibles desde el 2026-12-17.
+- **Fuente 1, la encuesta a dueños:** quienes respondieron "Sí" en R1 ("¿Trabajás en una veterinaria, un pet shop o una empresa de productos para mascotas?") y aceptaron la charla (R3) con el consentimiento marcado (R5) quedan descalificados para las entrevistas a dueños, pero son candidatos acá. Llegan por los canales de la sección **Distribución** de `evidence/surveys/2026-12-09-1104-olvido-de-cuidados-preventivos.md`. Disponibles desde el 2026-12-17.
 - **Fuente 2, clínicas de barrio:** 3 o 4 veterinarias de tu zona, en persona y en horario tranquilo (temprano o después de las 18). Empezar por tu veterinaria y la de tu red.
 - **Fuente 3, referidos:** C2 de cada conversación, para llegar a clínicas con socios o de cadena.
 - **Screener:**

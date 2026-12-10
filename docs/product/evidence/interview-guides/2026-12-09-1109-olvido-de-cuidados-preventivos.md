@@ -67,6 +67,14 @@ M5. ¿Qué hizo que se corriera la fecha esa vez?
 > **Creencia a prueba:** el atraso se debe principalmente al olvido (es lo que resuelve un aviso).
 > **Estábamos equivocados si:** en la mayoría de los episodios contados el dueño sabía que tocaba y lo postergó por plata, o no le vio la necesidad. Anotar en cada entrevista la causa principal del último episodio: olvido (sabía cada cuánto iba y se le pasó) / no conocía el calendario / plata / no ver la necesidad / otra. "No conocía el calendario" no cuenta como olvido: un aviso sobre una fecha que nadie cargó no lo resuelve.
 
+**Matriz de causas** (feedback docente, 2026-12-09). Completarla después de cada entrevista, una fila por episodio de atraso contado (vacuna y antiparasitario por separado):
+
+| Participante | Grupo | Evento | Causa principal | Tenía aviso | Consecuencia o cambio después (meta 1) |
+|---|---|---|---|---|---|
+| P1 | con atraso / resuelto | vacuna / antiparasitario / control | olvido / no conocía el calendario / plata / no ver la necesidad / otra | sí / no | {sí: cuál / no} |
+
+Al cerrar la ronda, contar por causa y por tipo de evento (por ejemplo, cuántos "no conocía el calendario" son de vacunas y cuántos de antiparasitarios). Si una causa se concentra en un tipo de evento, ahí se enfoca la siguiente ronda. Con 10 a 12 entrevistas el conteo es orientativo: sirve para decidir dónde mirar, no para dar porcentajes.
+
 ### Meta 1: les importa el atraso (8 min)
 
 Va al final del cuerpo: hablar de consecuencias y de culpa necesita confianza.
@@ -92,10 +100,10 @@ C3. Agradecer.
 
 ## Plan de reclutamiento
 
-- **Fuente principal:** los que aceptaron la charla (R2 = sí) en la encuesta [2026-12-09-1104-olvido-de-cuidados-preventivos.md](../surveys/2026-12-09-1104-olvido-de-cuidados-preventivos.md). Llegan por los canales de su sección **Distribución** (hoy, la red personal). El pool está disponible después de la primera revisión, el 2026-12-17.
+- **Fuente principal:** los que cumplen el criterio de candidato de la encuesta (aceptaron la charla en R3, marcaron el consentimiento R5 y no quedaron descalificados por R1 ni R2) en la encuesta [2026-12-09-1104-olvido-de-cuidados-preventivos.md](../surveys/2026-12-09-1104-olvido-de-cuidados-preventivos.md). Llegan por los canales de su sección **Distribución** (hoy, la red personal). El pool está disponible después de la primera revisión, el 2026-12-17.
 - **Orden de prioridad dentro del pool:**
   1. **Resueltos** (contradicen las creencias A y B de la encuesta): Q2 = "No, siempre en fecha" en las dos filas y Q4 = veterinaria o alarma propia.
-  2. **Con atraso y con aviso:** Q2 = "Sí" y Q6 marca algún aviso. Contradicen que el aviso resuelve el problema.
+  2. **Con atraso y con aviso:** Q2 = "Sí" y Q6a = "Sí". Contradicen que el aviso resuelve el problema.
   3. **Con atraso y sin aviso:** confirman la creencia; enseñan menos, pero hacen falta para las metas 1 y 3.
 - **Lo que la encuesta no cubre:** la red personal sobrerrepresenta AMBA y a personas jóvenes. Para dueños del interior o mayores de 55 (perfil Héctor): referidos de C2 y un posteo en 1 o 2 grupos de Facebook de mascotas de Rosario o Córdoba, con este screener. Nombrar los grupos antes de publicar.
 - **Screener** (ya resuelto por la encuesta para los opt-ins; usarlo completo para los referidos y los grupos):
