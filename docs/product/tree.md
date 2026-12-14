@@ -1,5 +1,5 @@
 # PetCare AI — árbol de producto
-generated: 2026-12-10 12:35 · rebuilt from the files, never edited by hand
+generated: 2026-12-14 14:00 · rebuilt from the files, never edited by hand
 
 **Outcome:** usuarios recurrentes: personas que cargan una mascota y vuelven cuando llega un aviso.
 
@@ -7,8 +7,8 @@ generated: 2026-12-10 12:35 · rebuilt from the files, never edited by hand
 
 - **Los dueños de mascotas pierden el rastro de los cuidados preventivos** · `framed` · [brief](opportunities/olvido-de-cuidados-preventivos/brief.md)
   - Creencias: 0 confirmadas · 0 contradichas o debilitadas · 4 sin verificar
-  - Soluciones: [5 comparadas](opportunities/olvido-de-cuidados-preventivos/solutions.md) · `chosen`: recordatorios-whatsapp (3 creencias registradas, sin verificar)
-  - Tests: [1 diseñada](opportunities/olvido-de-cuidados-preventivos/solution-tests.md) · T1 concierge `designed`, material pendiente
+  - Soluciones: [6 comparadas](opportunities/olvido-de-cuidados-preventivos/solutions.md) · `chosen`: recordatorios-whatsapp (3 creencias registradas, sin verificar)
+  - Tests: [3 diseñadas](opportunities/olvido-de-cuidados-preventivos/solution-tests.md) · T1 concierge `ready` (ensayo `synthetic` hecho; falta la firma veterinaria de la tabla), T2 pagador `designed`, T3 técnica `designed`; material de T2 y T3 pendiente
 - **El historial de salud de la mascota no está a mano cuando hace falta** · `framed` · [brief](opportunities/historial-no-disponible/brief.md)
   - Creencias: 0 confirmadas · 0 contradichas o debilitadas · 3 sin verificar
   - Soluciones: not explored

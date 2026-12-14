@@ -13,7 +13,7 @@ Hay una sola alternativa en prueba: `recordatorios-whatsapp`. Lo que se sabe del
 
 ## T1. recordatorios-whatsapp: recordatorios a mano por WhatsApp
 
-- **Estado de la prueba:** designed
+- **Estado de la prueba:** ready
 - **Diseñada:** 2026-12-10
 - **Creencia a prueba:** "[feature: recordatorios-whatsapp] [value] Al menos el 50% de los recordatorios de vencimiento enviados por WhatsApp termina en una acción declarada (aplicó, sacó turno, compró o pospuso con fecha) dentro de los 7 días." (`overview.md`)
 - **Riesgo:** [value]
@@ -32,7 +32,7 @@ Hay una sola alternativa en prueba: `recordatorios-whatsapp`. Lo que se sabe del
   - **Mezcla buscada:** al menos 4 que hoy no reciben aviso de nadie y al menos 3 a quienes ya les avisa la veterinaria. Ese segundo grupo muestra si el aviso suma algo donde ya existe uno. Además, al menos 4 con dos o más mascotas, el grupo donde el ensayo sugirió más atraso.
   - **Excluidos:** compañeros del curso, personas que trabajan en el rubro o en producto o UX, las respuestas del piloto de la encuesta y animales en tránsito o de refugio, que se analizan aparte y no entran en esta prueba.
 - **Material necesario:** guion de alta con consentimiento (Ley 25.326: para qué se usan los datos, quién los ve, cuándo se borran y cómo pedir la baja); tabla de frecuencias de vacunas y antiparasitarios por especie y edad, revisada por un veterinario real antes de empezar; plantilla única del recordatorio; mensaje del día 8; y planilla de registro (ver Señal). **Queda afuera a propósito:** app, automatización, historial, links a productos o pet shops, turnos, promociones y cualquier contenido extra. Todo eso es algo que la prueba no observaría.
-- **Material:** pendiente. Lo arma `/build-solution-test` en `materials/recordatorios-whatsapp-concierge/`.
+- **Material:** [materials/t1-recordatorios-whatsapp/](materials/t1-recordatorios-whatsapp/) (2026-12-14). Antes de correr, un veterinario matriculado tiene que firmar la tabla de frecuencias (`03-tabla-frecuencias.md`).
 - **Duración:** 1 semana de reclutamiento y alta, más **6 semanas** de ventana de vencimientos. El antiparasitario mensual o trimestral asegura que caigan vencimientos dentro de la ventana. Arranca después de las entrevistas (meta de la agenda: 2026-12-23) y no antes del 2027-01-04, para no medir durante las fiestas.
 - **Señal y umbral:**
   - **Unidad:** el recordatorio enviado, no la persona.
@@ -83,10 +83,54 @@ Agregada el 2026-12-10 por la devolución docente: la viabilidad de A1 depende d
 - **Procedencia esperada:** `real`.
 - **Sesgo conocido:** en T2a, los participantes conocen al equipo y pueden pagar por cortesía. Por eso cuenta solo el pago, no la intención, y se registra si el participante viene de la red personal.
 
+## T3. recordatorios-whatsapp: costo de la API de WhatsApp Business (en paralelo a T1)
+
+Agregada el 2026-12-14. El wizard-of-oz necesita esta cifra antes de arrancar, y T2 necesita saber cuál es el precio mínimo que cubre el costo de envío. Se puede correr ya, porque no necesita usuarios.
+
+- **Estado de la prueba:** designed
+- **Diseñada:** 2026-12-14
+- **Creencia a prueba:** "[feature: recordatorios-whatsapp] [feasibility] El costo de enviar los recordatorios por la API de WhatsApp Business, por mascota y por año, entra en el precio que pague quien termine pagando (dueño o clínica)." (`overview.md`)
+- **Riesgo:** [feasibility]
+- **Tipo de prueba:** technical test. **Responsable:** tecnología (la persona del equipo que se ocupa de la parte técnica).
+- **Qué hacemos:**
+  1. **Tarifa vigente.** Se baja la tabla oficial de precios de Meta para Argentina (plantillas de utilidad y de marketing) y la comisión del proveedor que se usaría (Cloud API directa o un BSP). Se anota la fecha de la consulta. Esa tabla queda fija para el cálculo.
+  2. **Categoría real de las plantillas.** Con una cuenta de prueba de WhatsApp Business, se mandan a aprobación las dos plantillas de T1: el recordatorio y el mensaje del día 8. Se registra si las aprueban y con qué categoría (utilidad o marketing). Si alguna queda como marketing, se reescribe **una sola vez** sacando lo que suene a promoción y se vuelve a mandar.
+  3. **Envío de control.** Se mandan las plantillas aprobadas a 2 o 3 números del equipo para confirmar que llegan, que las respuestas rápidas funcionan y que contestar dentro de las 24 h no genera otro cargo.
+  4. **Cálculo por mascota y por año**, en dos escenarios fijados ahora:
+     - **Peor caso:** vacuna anual + antiparasitario mensual = 13 recordatorios + 13 mensajes del día 8 = 26 plantillas por año.
+     - **Caso típico:** vacuna anual + antiparasitario trimestral = 5 recordatorios + 5 mensajes del día 8 = 10 plantillas por año.
+- **Con quién:** nadie del segmento. Solo números del equipo.
+- **Material necesario:** cuenta de prueba de WhatsApp Business con un número verificable (la arma tecnología); los textos de las dos plantillas de T1 (salen del material de T1); y una planilla de cálculo con tarifa, fecha, categoría de cada plantilla, mensajes por año en cada escenario y costo por mascota y por año. **Queda afuera a propósito:** automatización de envíos, alta por chat, integración con un CRM y cualquier otra plantilla. Nada de eso cambia el costo unitario que se mide acá.
+- **Material:** pendiente. Lo arma `/build-solution-test` en `materials/`.
+- **Duración:** 1 semana, sobre todo por los tiempos de aprobación de Meta. Termina antes de la baja de T1, que es cuando sale la oferta de T2a.
+- **Señal y umbral:**
+  - **Señal 1:** la categoría asignada a cada plantilla. **Pasa** si las dos quedan como utilidad, como mucho después de una reescritura.
+  - **Señal 2:** costo de mensajería por mascota y por año en el **peor caso**, con la tarifa de la categoría asignada. Regla: el costo de mensajería no puede superar el 10% del ingreso.
+    - **B2C:** pasa si cuesta **USD 2,40 o menos** por mascota y por año (10% de USD 2 × 12 meses).
+    - **B2B:** pasa si un abono de USD 20 por mes alcanza para **200 mascotas activas o más** por clínica dentro de ese 10% (USD 24 por año ÷ costo por mascota ≥ 200). El 200 es `assumption`, se fija ahora y no se corrige con lo que salga de las conversaciones con clínicas. Si esas conversaciones muestran otro tamaño, va como nota al lado del resultado.
+- **Regla de decisión:**
+  - **continue:** las dos plantillas quedan como utilidad y el peor caso pasa en los dos escenarios de pagador.
+  - **change:**
+    - Si el peor caso pasa en un solo escenario, T2 sigue y solo puede continuar el pagador donde la cuenta cierra.
+    - Si solo pasa el caso típico, se recortan mensajes (sin día 8, o antiparasitario cada 3 meses) y la versión recortada se vuelve a probar en T1 o en el wizard-of-oz.
+    - Si después de reescribirla alguna plantilla queda como marketing, se recalcula con esa tarifa y se aplica esta misma regla.
+  - **discard** del canal WhatsApp si ni siquiera el caso típico pasa en algún escenario: el aviso funciona pero el canal no se paga. Se vuelve a `solutions.md` para revisar mecanismos sin costo por mensaje (`tarjeta-proxima-dosis`, `plan-al-calendario`) o un pagador que absorba el costo (el laboratorio).
+- **Procedencia esperada:** `real` para la categoría y la aprobación de las plantillas, porque las decide Meta sobre los textos reales. `secondary` para la tarifa, que sale de la tabla oficial, con la fecha de consulta. El costo facturado de verdad recién se ve en el wizard-of-oz.
+- **Sesgo conocido:** la tarifa puede cambiar (Meta ya cambió su modelo de precios). Por eso el resultado se anota con la fecha de la tabla y se recalcula antes del wizard-of-oz.
+- **Paso siguiente si pasa:** en el wizard-of-oz se mide el costo facturado por mascota y por año con volumen real y se compara contra este cálculo. Si se aparta más de un 25%, se recalcula la regla de decisión.
+
 ## Resultados
 
-*(Se completa con `/analyze-solution-tests`.)*
+### T1. recordatorios-whatsapp: recordatorios a mano por WhatsApp
+- **Resultado:** `not run`. La prueba real no se corrió: la encuesta todavía no salió al campo (no hay pool de opt-in), la tabla de frecuencias no tiene la firma de un veterinario y la ventana no arranca antes del 2027-01-04.
+- **Ensayo de la mecánica, 2026-12-14 (`synthetic`):** 3 personas sintéticas haciendo el rol (Camila Ferreyra, Héctor Giménez y Martín Rossi) y 5 recordatorios, en tiempo comprimido. Es un ensayo y no evidencia: no se compara contra el umbral y no anota ninguna creencia. Sirvió para corregir el material (M1 a M7, ya aplicados) y dejó dos cambios de diseño pendientes: D1, sumar el código de causa "no conocía el calendario", y D2, sumar "tiene sistema propio" como subsegmento direccional. Detalle en [ensayo.md](materials/t1-recordatorios-whatsapp/ensayo-2026-12-14/ensayo.md).
+
+### T2. recordatorios-whatsapp: quién paga
+- **Resultado:** `not run`. Falta el material, y T2a depende del cierre de T1.
+
+### T3. recordatorios-whatsapp: costo de la API de WhatsApp Business
+- **Resultado:** `not run`. Falta el material.
 
 ## Decisión
 
-*(Se completa con `/analyze-solution-tests`.)*
+Ninguna todavía: no hay resultados `real`. `recordatorios-whatsapp` sigue elegida para probar.
