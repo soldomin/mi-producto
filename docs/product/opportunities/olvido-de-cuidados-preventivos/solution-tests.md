@@ -57,6 +57,48 @@ Hay una sola alternativa en prueba: `recordatorios-whatsapp`. Lo que se sabe del
 - **Sesgo conocido:** saber que participan de una prueba puede hacer que respondan más que con un servicio real. Por eso no se insiste ni se agradece la acción mientras dura la ventana, y el paso siguiente lo corrige con más gente y más tiempo.
 - **Paso siguiente si pasa:** wizard-of-oz con envío semiautomático y un alta que el dueño completa solo por chat, con 30 dueños o más durante 3 meses. Mide si la acción se sostiene en el segundo y el tercer recordatorio, que es el indicador temprano del outcome (90 días). Ese paso incluye la prueba de usabilidad del alta (`[usability]`) y antes de empezar requiere la consulta con tecnología sobre el costo de la API de WhatsApp Business (`[feasibility]`). **Tampoco arranca sin un resultado de T2:** si T1 pasa y ningún pagador aparece, se valida el uso pero no el modelo.
 
+## T1p. recordatorios-whatsapp: piloto real de T1, chico y con fechas de libreta
+
+Agregada el 2026-12-14. T1 está bloqueada por tres cosas: no hay pool de opt-in, falta la firma del veterinario y la ventana no arranca antes del 2027-01-04. Esta es la versión más chica de T1 que se puede correr con personas reales esquivando los dos primeros bloqueos. **No reemplaza a T1 y no decide nada sobre la alternativa.**
+
+- **Estado de la prueba:** designed
+- **Diseñada:** 2026-12-14
+- **Creencia a prueba:** la misma que T1 ("[feature: recordatorios-whatsapp] [value] Al menos el 50% de los recordatorios… termina en una acción declarada… dentro de los 7 días."). **Este piloto no la puede pasar ni refutar** (ver Regla de decisión).
+- **Riesgo:** [value]
+- **Tipo de prueba:** concierge (el de T1, a menor escala)
+- **Qué hacemos:** los pasos 1 a 6 de T1, con el mismo material ([materials/t1-recordatorios-whatsapp/](materials/t1-recordatorios-whatsapp/)) y dos diferencias:
+  1. **Reclutamiento solo al final de las entrevistas** (versión B de `01-mensaje-reclutamiento.md`). No depende de la encuesta.
+  2. **Solo entran los cuidados que tienen la próxima fecha escrita en la libreta por su veterinario** (regla 1 de `03-tabla-frecuencias.md`). No se calcula ningún vencimiento con la tabla, así que no hace falta la firma. Los cuidados sin fecha en la libreta se anotan en `cuidados_sin_recordatorio` como `{mascota}:{cuidado}=sin_fecha_libreta`, y quedan sin recordatorio.
+  - La plantilla del recordatorio lleva la línea "para qué sirve". Hasta que el veterinario la revise, se usa una versión neutra que no es una indicación clínica: "Es la fecha que anotó tu veterinario en la libreta."
+- **Con quién:**
+  - **Perfil y excluidos:** los mismos de T1.
+  - **Cantidad:** de 4 a 6 dueños, de entre los 10 a 12 entrevistados de la guía de dueños. Tienen que tener al menos un cuidado con la próxima fecha en la libreta que venza dentro de la ventana.
+  - **Mezcla:** no se busca. Se registra la que salga (aviso actual, cantidad de mascotas, sistema propio).
+- **Material necesario:** el de T1, sin la tabla firmada. Las planillas se copian en una carpeta aparte (`materials/t1-recordatorios-whatsapp/piloto-2027-01/`) para que estas filas no se mezclen con las de T1.
+- **Material:** el de T1 (2026-12-14), con las dos diferencias de arriba. Lo único nuevo es la copia de las planillas, que se arma al empezar.
+- **Duración:**
+  - **Alta:** del 2026-12-28 al 2027-01-03.
+  - **Recordatorios:** se envían del 2027-01-04 al 2027-01-17.
+  - **Cierre:** con el día 8 del último recordatorio, a más tardar el 2027-01-25. Después viene la baja.
+- **Señal y umbral:**
+  - **Señal:** la de T1, calculada igual, con el tope de 3 recordatorios por dueño.
+  - **Resultado fijado de antemano: `inconclusive`.** Con 4 a 6 dueños y 2 semanas no se llega al mínimo de T1 (20 recordatorios de 10 dueños). La proporción se informa con su n y **no se compara contra el 50%**.
+  - **Lo que sí se mira** (descriptivo, con su n):
+    - si los dueños reales contestan el aviso, sea con acción o no: proporción de recordatorios con cualquier respuesta dentro de los 7 días;
+    - las causas de no actuar, de la ventana y del día 8;
+    - los minutos de alta;
+    - cada vez que quien opera tuvo que salirse del material: qué pasó y qué hizo.
+- **Regla de decisión:**
+  - **Sobre la alternativa:** ninguna. El resultado es `inconclusive` y no mueve la creencia en `overview.md`. Pase lo que pase, `recordatorios-whatsapp` sigue a la espera de T1.
+  - **Sobre el material (lo único que decide este piloto):** si quien opera tuvo que salirse del material al menos una vez, el material se corrige con `/build-solution-test` antes de T1. Si nadie contestó ningún recordatorio, antes de T1 se revisa la plantilla y el horario de envío, sin cambiar la señal ni el umbral.
+  - **Los recordatorios del piloto no se suman a T1**, porque la muestra es distinta (solo fechas de libreta) y la ventana es más corta. Quienes participen pueden seguir en T1, pero sus recordatorios de T1 se informan también aparte.
+- **Procedencia esperada:** `real`. Son dueños reales del segmento, aunque el n no alcanza para leer la creencia.
+- **Sesgo conocido:**
+  - Quien tiene la próxima fecha escrita en la libreta probablemente se olvida menos que el resto, y la muestra queda sesgada a favor del aviso.
+  - Además, los participantes vienen de una entrevista sobre el tema, que los acaba de hacer pensar en los cuidados.
+  - Las dos cosas empujan la tasa hacia arriba: un número alto acá no anticipa que T1 vaya a pasar. Un número bajo, en cambio, sí es una alerta.
+- **Paso siguiente:** T1, tal como está diseñada, con el material corregido.
+
 ## T2. recordatorios-whatsapp: quién paga (en paralelo a T1)
 
 Agregada el 2026-12-10 por la devolución docente: la viabilidad de A1 depende del pagador, y conviene seguirla a la par de la prueba de comportamiento para no terminar con uso validado y sin modelo.
@@ -124,6 +166,9 @@ Agregada el 2026-12-14. El wizard-of-oz necesita esta cifra antes de arrancar, y
 ### T1. recordatorios-whatsapp: recordatorios a mano por WhatsApp
 - **Resultado:** `not run`. La prueba real no se corrió: la encuesta todavía no salió al campo (no hay pool de opt-in), la tabla de frecuencias no tiene la firma de un veterinario y la ventana no arranca antes del 2027-01-04.
 - **Ensayo de la mecánica, 2026-12-14 (`synthetic`):** 3 personas sintéticas haciendo el rol (Camila Ferreyra, Héctor Giménez y Martín Rossi) y 5 recordatorios, en tiempo comprimido. Es un ensayo y no evidencia: no se compara contra el umbral y no anota ninguna creencia. Sirvió para corregir el material (M1 a M7, ya aplicados) y dejó dos cambios de diseño pendientes: D1, sumar el código de causa "no conocía el calendario", y D2, sumar "tiene sistema propio" como subsegmento direccional. Detalle en [ensayo.md](materials/t1-recordatorios-whatsapp/ensayo-2026-12-14/ensayo.md).
+
+### T1p. recordatorios-whatsapp: piloto real de T1
+- **Resultado:** `not run`. Arranca con el alta el 2026-12-28, después de las entrevistas. El resultado ya está fijado como `inconclusive` para la creencia: solo decide sobre el material.
 
 ### T2. recordatorios-whatsapp: quién paga
 - **Resultado:** `not run`. Falta el material, y T2a depende del cierre de T1.

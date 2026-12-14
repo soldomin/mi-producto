@@ -95,7 +95,7 @@ A1 y A2 son el mismo mecanismo (un recordatorio que le llega al dueño) con dist
 
 ## A probar
 
-- **A1:** "Al menos el 50% de los recordatorios de vencimiento enviados por WhatsApp termina en una acción declarada (aplicó, sacó turno, compró o pospuso con fecha) dentro de los 7 días." Es la creencia que la mata: si el dueño recibe el aviso y no actúa, el atraso no venía del olvido y ningún canal de aviso lo resuelve. Diseñada en [solution-tests.md](solution-tests.md), T1 (concierge, 2026-12-10).
+- **A1:** "Al menos el 50% de los recordatorios de vencimiento enviados por WhatsApp termina en una acción declarada (aplicó, sacó turno, compró o pospuso con fecha) dentro de los 7 días." Es la creencia que la mata: si el dueño recibe el aviso y no actúa, el atraso no venía del olvido y ningún canal de aviso lo resuelve. Diseñada en [solution-tests.md](solution-tests.md), T1 (concierge, 2026-12-10). Antes de T1 va T1p (2026-12-14), un piloto real con 4 a 6 entrevistados y solo con fechas de libreta. Su resultado está fijado como `inconclusive` y solo decide sobre el material.
 - **A1, pagador (en paralelo):** las dos creencias `[viability]` de la oportunidad (dueño a USD 2 por mes, clínica a USD 20 por mes). Diseñada en [solution-tests.md](solution-tests.md), T2 (2026-12-10).
 - **A1, costo del canal (en paralelo):** la creencia `[feasibility]` sobre el costo de la API de WhatsApp Business por mascota y por año. Diseñada en [solution-tests.md](solution-tests.md), T3 (prueba técnica a cargo de tecnología, 2026-12-14).
 
